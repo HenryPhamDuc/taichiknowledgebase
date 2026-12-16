@@ -1,5 +1,8 @@
-# Reference
+# Tai Chi Knowledge Base reference — moved to TaichiKB
 
-Supporting material for the rest of the site. The glossary collects the Chinese terms, pinyin, Wade-Giles, and characters used throughout the knowledge base, organized by category so you can look something up quickly while you read.
+This section has moved to the [Taichi Knowledge Base](https://taichikb.github.io/en/articles/).
 
-Start with the [Glossary](glossary/) if a term in another article caught your attention. It is meant to be a working reference, not something to read end to end.
+<meta http-equiv="refresh" content="0; url=https://taichikb.github.io/en/articles/">
+<link rel="canonical" href="https://taichikb.github.io/en/articles/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://taichikb.github.io/en/articles/");</script>

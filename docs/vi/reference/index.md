@@ -1,5 +1,8 @@
-# Tham Khảo
+# Tai Chi Knowledge Base reference — moved to TaichiKB
 
-Tài liệu bổ trợ cho phần còn lại của trang web. Phần thuật ngữ (Glossary) tập hợp các thuật ngữ tiếng Trung, phiên âm pinyin, Wade-Giles, và chữ Hán được sử dụng xuyên suốt kho tri thức, sắp xếp theo chủ đề để bạn tra cứu nhanh khi đang đọc một bài viết khác.
+Mục này đã chuyển về [Thư Viện Thái Cực (TaichiKB)](https://taichikb.github.io/vi/articles/).
 
-Bắt đầu với [Thuật Ngữ](glossary/) nếu một thuật ngữ trong bài viết khác khiến bạn chú ý. Đây là tài liệu tham khảo làm việc, không phải thứ để đọc từ đầu đến cuối.
+<meta http-equiv="refresh" content="0; url=https://taichikb.github.io/vi/articles/">
+<link rel="canonical" href="https://taichikb.github.io/vi/articles/">
+<meta name="robots" content="noindex">
+<script>location.replace("https://taichikb.github.io/vi/articles/");</script>
